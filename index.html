@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scoreboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="scoreboard-container">
+        <div class="team home-team">
+            <div class="team-label">HOME</div>
+            <div class="score-display" id="home">12</div>
+            <div class="buttons-group">
+                <button onclick="homePlus1()" class="btn-increment">+1</button>
+                <button onclick="homePlus2()" class="btn-increment">+2</button>
+                <button onclick="homePlus3()" class="btn-increment">+3</button>
+            </div>
+        </div>
+
+        <div class="team guest-team">
+            <div class="team-label">GUEST</div>
+            <div class="score-display" id="guest">5</div>
+            <div class="buttons-group">
+                <button onclick="guestPlus1()" class="btn-increment">+1</button>
+                <button onclick="guestPlus2()" class="btn-increment">+2</button>
+                <button onclick="guestPlus3()" class="btn-increment">+3</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>

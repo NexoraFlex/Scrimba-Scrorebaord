@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1a2849;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.scoreboard-container {
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+    background: linear-gradient(135deg, #243555 0%, #1a2849 100%);
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.team {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.team-label {
+    font-size: 36px;
+    font-weight: bold;
+    color: #ffffff;
+    letter-spacing: 2px;
+}
+
+.score-display {
+    background-color: #000000;
+    color: #ff1744;
+    font-size: 100px;
+    font-weight: bold;
+    padding: 20px 40px;
+    border-radius: 10px;
+    min-width: 200px;
+    text-align: center;
+    font-family: 'Courier New', monospace;
+    letter-spacing: 5px;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.8), 0 0 15px rgba(255, 23, 68, 0.3);
+}
+
+.buttons-group {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-increment {
+    width: 60px;
+    height: 60px;
+    border: 2px solid #4a7dd1;
+    background-color: transparent;
+    color: #4a7dd1;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-increment:hover {
+    background-color: rgba(74, 125, 209, 0.2);
+    border-color: #6ba3ff;
+    color: #6ba3ff;
+}
+
+.btn-increment:active {
+    background-color: rgba(74, 125, 209, 0.4);
+    transform: scale(0.95);
+}
